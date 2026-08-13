@@ -1,0 +1,11 @@
+title: ChefIQ
+description: AI culinary intelligence and precision meal planning — Michelin-trained chef persona generates 3 restaurant-quality recipes with technique highlights, macros, and wine pairings
+author: ashishpatel26
+language: python
+framework: langchain
+tags: [culinary, recipe-generation, meal-planning, nutrition, fine-dining, chef, json-output, food-tech]
+industry: food-technology
+difficulty: beginner
+llm: gpt-4o-mini
+entrypoint: agent.py
+requirements: requirements.txt
